@@ -28,8 +28,25 @@ public class Library {
         return members.get(members.size()-1).getID();
     }
 
-    public void removeMember(){
-        
+    public void removeMember(Member member){
+        if(!members.contains(member)){
+            System.out.println("Member doesn't exist");
+            return;
+        }
+        members.remove(member);
+    }
+
+    public int addBook(String title, String author){
+        books.add(new Book(title,author));
+        return books.get(books.size()-1).getBookID();
+    }
+
+    public void removeBook(Book book){
+        if(!books.contains(book)){
+            System.out.println("Book doesn't exist");
+            return;
+        }
+        books.remove(book);
     }
     public Librarian getLibrarian() {
         return librarian;

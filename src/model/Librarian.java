@@ -16,11 +16,16 @@ public class Librarian extends User{
         book.setisAvailable();
     }
 
-    public int addMember(Library library){
+    public int addMember(String name, String password, Library library){
         return library.addMember(name, password);
     }
 
-    public void removeMember(Library library){
-        library.removeMember();
+    public void removeMember(Library library, Member member){
+        library.removeMember(member);
     }
+
+    public int addBook(Library library, String title, String author){
+        return library.addBook(title, author);
+    }
+
 }
