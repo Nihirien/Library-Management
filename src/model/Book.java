@@ -21,11 +21,9 @@ public class Book{
 
     public boolean isAvailable(){
         if(this.isAvailable){
-            System.out.println("Book is available to be borrowed.");
             return true;
         }
         else{
-            System.out.println("The book isn't currently available");
             return false;
     }
 }

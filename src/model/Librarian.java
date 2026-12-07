@@ -7,7 +7,7 @@ public class Librarian extends User{
     }
 
     public void displayMenu(){
-        System.out.println("1.Restock/n2.Add member/n3.Remove member/n4.Add book/n5.Remove book/n6.Change password");
+        System.out.println("1.Restock.\n2.Add member.\n3.Remove member.\n4.Add book.\n5.Remove book.\n6.Change password.\n7.Log out.");
     }
     
     public void Restock(Book book){
@@ -16,7 +16,7 @@ public class Librarian extends User{
         book.setisAvailable();
     }
 
-    public int addMember(String name, String password, Library library){
+    public Member addMember(String name, String password, Library library){
         return library.addMember(name, password);
     }
 
@@ -24,7 +24,7 @@ public class Librarian extends User{
         library.removeMember(member);
     }
 
-    public int addBook(Library library, String title, String author){
+    public Book addBook(Library library, String title, String author){
         return library.addBook(title, author);
     }
 

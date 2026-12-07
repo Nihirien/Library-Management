@@ -29,6 +29,10 @@ public abstract class User{
         this.password = password;
     }
 
+    public String getName(){
+        return this.name;
+    }
+
     public int getID(){
         return this.ID;
     }
