@@ -1,0 +1,10 @@
+# Java build output
+/out/
+/bin/
+*.class
+*.jar
+
+# VS Code and OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
